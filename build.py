@@ -18,6 +18,8 @@ ROOT = Path(__file__).parent
 SITE = "https://castancarvalho.github.io/everydaygym/"
 EMAIL = "rcadevteam@gmail.com"
 PACKAGE = "app.everydaygym"
+# GoatCounter site code (https://<code>.goatcounter.com): page views without cookies or personal data.
+GOATCOUNTER = "everydaygym"
 
 # Every page and its folder per language ("" is the site root). Home and support come from
 # src/<key>.<lang>.html, the legal pages from the app's legal/ folder.
@@ -89,7 +91,8 @@ TEMPLATE = """<!DOCTYPE html>
 {alternates}
   <link rel="icon" href="{root}favicon.png">
   <link rel="stylesheet" href="{root}assets/site.css">
-{redirect}</head>
+{redirect}  <script data-goatcounter="https://{goatcounter}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
 <body>
 <header class="top">
   <div class="wrap">
@@ -204,7 +207,7 @@ def render(key: str, lang: str, legal: Path) -> str:
     alternates += f'\n  <link rel="alternate" hreflang="x-default" href="{SITE}{PAGES[key]["en"]}">'
 
     return TEMPLATE.format(
-        html_lang=t["html_lang"], title=title, description=description, site=SITE, og=t["og"],
+        html_lang=t["html_lang"], goatcounter=GOATCOUNTER, title=title, description=description, site=SITE, og=t["og"],
         alternates=alternates, root=root, redirect=REDIRECT if (key, lang) == ("home", "pt") else "",
         home=home, nav=nav_html, lang_group=t["lang_group"], flags=flags, main=body.strip(), email=EMAIL,
         privacy_href=href("privacy"), privacy=t["privacy"], terms_href=href("terms"), terms=t["terms"],

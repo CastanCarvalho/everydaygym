@@ -31,6 +31,11 @@ When you change a page's text in one language, change the other too. The Portugu
 visitors whose browser is in another language to `en/` until they pick a flag (`assets/site.js`
 remembers it).
 
+## Page views
+[GoatCounter](https://www.goatcounter.com), site code `everydaygym` (`GOATCOUNTER` in `build.py`;
+dashboard at https://everydaygym.goatcounter.com): no cookies, no personal data. Clicks on the beta email,
+testing page and Play Store buttons are counted as events `beta-email`, `beta-testing-page` and `play-store`.
+
 ## Assets
 - `assets/site.css`: the app's dark green palette (`Color.kt`, GreenDark) with One UI pills and cards.
 - `assets/screens/<pt|en>/1–8.webp`, `assets/icon.png`, `favicon.png` and `assets/og-*.jpg` come from the
