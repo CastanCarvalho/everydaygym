@@ -1,21 +1,144 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="pt-BR">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Everyday Gym</title>
-<link rel="stylesheet" href="assets/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Everyday Gym: monte, registre e acompanhe seus treinos</title>
+  <meta name="description" content="Diário de treino para academia: importe o treino de um print, registre série por série e veja sua evolução. Grátis, sem conta, sem anúncios e sem internet: seus dados ficam no celular.">
+  <meta property="og:title" content="Everyday Gym: monte, registre e acompanhe seus treinos">
+  <meta property="og:description" content="Diário de treino para academia: importe o treino de um print, registre série por série e veja sua evolução. Grátis, sem conta, sem anúncios e sem internet: seus dados ficam no celular.">
+  <meta property="og:image" content="https://castancarvalho.github.io/everydaygym/assets/og-pt.jpg">
+  <meta name="theme-color" content="#000000">
+  <link rel="alternate" hreflang="pt-BR" href="https://castancarvalho.github.io/everydaygym/">
+  <link rel="alternate" hreflang="en-US" href="https://castancarvalho.github.io/everydaygym/en/">
+  <link rel="alternate" hreflang="x-default" href="https://castancarvalho.github.io/everydaygym/en/">
+  <link rel="icon" href="favicon.png">
+  <link rel="stylesheet" href="assets/site.css">
+  <script>
+    try { const s = localStorage.getItem("everydaygym-lang"); if (s === "en" || (!s && !/^pt/i.test(navigator.language))) location.replace("en/" + location.hash); } catch (e) {}
+  </script>
 </head>
 <body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/icon.png" alt="">Everyday Gym</a>
+    <nav>
+      <a class="opt" href="#como-funciona">Como funciona</a>
+      <a class="opt" href="#recursos">Recursos</a>
+      <a href="#beta">Entrar no beta</a>
+      <a class="opt" href="suporte/">Suporte</a>
+      <div class="lang" role="group" aria-label="Idioma">
+        <a href="./" hreflang="pt-BR" aria-current="true" title="Português (Brasil)" aria-label="Português (Brasil)"><svg viewBox="0 0 20 14"><rect width="20" height="14" fill="#009c3b"/><path d="M10 1.8 18 7 10 12.2 2 7z" fill="#ffdf00"/><circle cx="10" cy="7" r="3.2" fill="#002776"/></svg></a>
+        <a href="en/" hreflang="en-US" title="English (US)" aria-label="English (US)"><svg viewBox="0 0 19 10" preserveAspectRatio="none"><rect width="19" height="10" fill="#b22234"/><path d="M0 1.15h19M0 2.69h19M0 4.23h19M0 5.77h19M0 7.31h19M0 8.85h19" stroke="#fff" stroke-width=".77"/><rect width="7.6" height="5.38" fill="#3c3b6e"/></svg></a>
+      </div>
+    </nav>
+  </div>
+</header>
+
 <main>
-<h1>Everyday Gym</h1>
-<p>A free, private gym app for Android. Your data stays on your phone: no account, no ads and no internet access.</p>
-<p lang="pt-BR">Um app de academia gratuito e privado para Android. Seus dados ficam no seu celular: sem conta, sem anúncios e sem acesso à internet.</p>
-<ul class="links">
-<li><a href="privacy/" hreflang="en">Privacy Policy</a></li>
-<li><a href="privacidade/" hreflang="pt-BR">Política de Privacidade</a></li>
-</ul>
-<p>Contact / Contato: <a href="mailto:rcadevteam@gmail.com">rcadevteam@gmail.com</a></p>
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <div class="eyebrow">Para quem treina toda semana</div>
+        <h1>Seu treino de academia, série por série.</h1>
+        <p class="lead">Monte seu plano (ou importe de um print), registre cada exercício em poucos toques e veja suas cargas subindo. Grátis, sem conta, sem anúncios e sem internet: seus dados ficam no seu celular.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#beta"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10" /><path d="M3 7l9 6l9 -6" /></svg></span>Entrar no beta</a>
+          <a class="btn btn-ghost" href="#como-funciona">Ver como funciona</a>
+        </div>
+        <p class="note">Android 8.0 ou mais novo · Português e inglês · Em teste fechado na Google Play</p>
+      </div>
+      <div class="shots" aria-hidden="true">
+        <img src="assets/screens/pt/1.webp" alt="" width="540" height="960">
+        <img src="assets/screens/pt/3.webp" alt="" width="540" height="960">
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="como-funciona">
+    <div class="wrap">
+      <h2>Como funciona</h2>
+      <p class="sub">Do plano que o seu professor mandou até o gráfico da sua evolução, tudo no celular, mesmo sem sinal na academia.</p>
+      <ol class="steps">
+        <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 8h.01" /><path d="M6 13l2.644 -2.644a1.21 1.21 0 0 1 1.712 0l3.644 3.644" /><path d="M13 13l1.644 -1.644a1.21 1.21 0 0 1 1.712 0l1.644 1.644" /><path d="M3 7v-2a2 2 0 0 1 2 -2h2" /><path d="M3 17v2a2 2 0 0 0 2 2h2" /><path d="M17 3h2a2 2 0 0 1 2 2v2" /><path d="M17 21h2a2 2 0 0 0 2 -2v-2" /></svg></span><h3>Traga seu plano</h3><p>Compartilhe os prints do treino com o app. Ele lê o texto no próprio celular e reconhece cada exercício. Ou monte à mão: treinos A, B, C…</p></li>
+        <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 5.5l1.5 1.5l2.5 -2.5" /><path d="M3.5 11.5l1.5 1.5l2.5 -2.5" /><path d="M3.5 17.5l1.5 1.5l2.5 -2.5" /><path d="M11 6l9 0" /><path d="M11 12l9 0" /><path d="M11 18l9 0" /></svg></span><h3>Treine</h3><p>Cada exercício abre com a carga da última vez. Marque as séries com um toque e deixe o timer de descanso avisar a hora da próxima.</p></li>
+        <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19l16 0" /><path d="M4 15l4 -6l4 2l4 -5l4 4" /></svg></span><h3>Veja sua evolução</h3><p>Recordes, gráfico de carga de cada exercício, semanas na meta e aviso dos exercícios que pararam de progredir.</p></li>
+        <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-6" /><path d="M11 16a1 1 0 1 0 2 0a1 1 0 0 0 -2 0" /><path d="M8 11v-4a4 4 0 1 1 8 0v4" /></svg></span><h3>Seus dados ficam com você</h3><p>O app não tem permissão de internet. Backup é um arquivo que você guarda onde quiser.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block" id="recursos">
+    <div class="wrap">
+      <h2>Recursos</h2>
+      <p class="sub">Feito para o dia a dia da academia: rápido de registrar, fácil de acompanhar.</p>
+      <div class="grid">
+        <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 8h.01" /><path d="M6 13l2.644 -2.644a1.21 1.21 0 0 1 1.712 0l3.644 3.644" /><path d="M13 13l1.644 -1.644a1.21 1.21 0 0 1 1.712 0l1.644 1.644" /><path d="M3 7v-2a2 2 0 0 1 2 -2h2" /><path d="M3 17v2a2 2 0 0 0 2 2h2" /><path d="M17 3h2a2 2 0 0 1 2 2v2" /><path d="M17 21h2a2 2 0 0 0 2 -2v-2" /></svg></span><h3>Importe de um print</h3><p>Recebeu o treino como imagem? O app lê os prints no celular, sem enviar nada, e só pede que você confira os exercícios em dúvida.</p></div>
+        <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h1" /><path d="M6 8h-2a1 1 0 0 0 -1 1v6a1 1 0 0 0 1 1h2" /><path d="M6 7v10a1 1 0 0 0 1 1h1a1 1 0 0 0 1 -1v-10a1 1 0 0 0 -1 -1h-1a1 1 0 0 0 -1 1" /><path d="M9 12h6" /><path d="M15 7v10a1 1 0 0 0 1 1h1a1 1 0 0 0 1 -1v-10a1 1 0 0 0 -1 -1h-1a1 1 0 0 0 -1 1" /><path d="M18 8h2a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-2" /><path d="M22 12h-1" /></svg></span><h3>Modo treino</h3><p>Uma linha por exercício com séries, repetições e carga. Troque por um parecido quando o aparelho estiver ocupado e guarde a regulagem de cada um.</p></div>
+        <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" /><path d="M12 12l3 2" /><path d="M12 7v5" /></svg></span><h3>Timer de descanso</h3><p>Com vibração, notificação e contagem na barra de status, ajustável por exercício. Exercícios por tempo (prancha) e cardio também.</p></div>
+        <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21l8 0" /><path d="M12 17l0 4" /><path d="M7 4l10 0" /><path d="M17 4v8a5 5 0 0 1 -10 0v-8" /><path d="M3 9a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" /><path d="M17 9a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" /></svg></span><h3>Evolução e recordes</h3><p>Cada treino comparado com a última vez, recordes recentes, séries por músculo na semana, peso e medidas corporais.</p></div>
+        <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" /><path d="M15 6a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" /><path d="M15 18a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" /><path d="M8.7 10.7l6.6 -3.4" /><path d="M8.7 13.3l6.6 3.4" /></svg></span><h3>Compartilhe o plano</h3><p>Mande seu plano pelo WhatsApp: quem recebe toca no arquivo e importa no app. Duplique planos e compare o novo com o anterior.</p></div>
+        <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9a3 3 0 0 1 3 -3h6a3 3 0 0 1 3 3v6a3 3 0 0 1 -3 3h-6a3 3 0 0 1 -3 -3v-6" /><path d="M9 18v3h6v-3" /><path d="M9 6v-3h6v3" /></svg></span><h3>No relógio</h3><p>App para Wear OS: marque séries, veja o descanso e ajuste a carga girando a moldura. Em breve na Play Store.</p></div>
+        <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 5.5l1.5 1.5l2.5 -2.5" /><path d="M3.5 11.5l1.5 1.5l2.5 -2.5" /><path d="M3.5 17.5l1.5 1.5l2.5 -2.5" /><path d="M11 6l9 0" /><path d="M11 12l9 0" /><path d="M11 18l9 0" /></svg></span><h3>158 exercícios</h3><p>Com demonstração, instruções passo a passo, músculos e equipamentos. Crie os seus com foto ou vídeo.</p></div>
+        <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-6" /><path d="M11 16a1 1 0 1 0 2 0a1 1 0 0 0 -2 0" /><path d="M8 11v-4a4 4 0 1 1 8 0v4" /></svg></span><h3>Privado de verdade</h3><p>Sem conta, sem anúncios, sem analytics e sem rastreamento. O próprio Android garante que nada sai do celular.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="telas">
+    <div class="wrap">
+      <h2>Telas</h2>
+      <p class="sub">Tema claro, escuro ou do sistema, com quatro paletas de cores.</p>
+    </div>
+    <div class="gallery" tabindex="0" aria-label="Capturas de tela do app">
+      <img src="assets/screens/pt/1.webp" alt="Início: sua semana e o próximo treino" width="540" height="960" loading="lazy">
+      <img src="assets/screens/pt/2.webp" alt="Revisão do treino importado de um print" width="540" height="960" loading="lazy">
+      <img src="assets/screens/pt/3.webp" alt="Modo treino: séries, repetições e carga" width="540" height="960" loading="lazy">
+      <img src="assets/screens/pt/4.webp" alt="Evolução: semanas na meta e recordes" width="540" height="960" loading="lazy">
+      <img src="assets/screens/pt/5.webp" alt="Gráfico de carga de um exercício" width="540" height="960" loading="lazy">
+      <img src="assets/screens/pt/6.webp" alt="Biblioteca de exercícios" width="540" height="960" loading="lazy">
+      <img src="assets/screens/pt/7.webp" alt="Peso e medidas corporais" width="540" height="960" loading="lazy">
+      <img src="assets/screens/pt/8.webp" alt="Boas-vindas: seus dados ficam no seu celular" width="540" height="960" loading="lazy">
+    </div>
+  </section>
+
+  <section class="block" id="beta">
+    <div class="wrap">
+      <h2>Entrar no beta</h2>
+      <p class="sub">O Everyday Gym está em teste fechado na Google Play. Para participar, peça acesso por e-mail: é grátis e você recebe as atualizações pela própria Play Store.</p>
+      <ol class="steps beta">
+        <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10" /><path d="M3 7l9 6l9 -6" /></svg></span><h3>Peça acesso</h3><p>Mande um e-mail para <a href="mailto:rcadevteam@gmail.com?subject=Quero%20entrar%20no%20beta%20do%20Everyday%20Gym&amp;body=Ol%C3%A1%21%20Quero%20participar%20do%20teste%20fechado%20do%20Everyday%20Gym.%0A%0AE-mail%20da%20minha%20conta%20Google%20%28o%20mesmo%20da%20Play%20Store%29%3A%20%0AModelo%20do%20celular%3A%20%0A">rcadevteam@gmail.com</a> com o e-mail da sua conta Google, o mesmo que você usa na Play Store.</p><a class="btn btn-primary" href="mailto:rcadevteam@gmail.com?subject=Quero%20entrar%20no%20beta%20do%20Everyday%20Gym&amp;body=Ol%C3%A1%21%20Quero%20participar%20do%20teste%20fechado%20do%20Everyday%20Gym.%0A%0AE-mail%20da%20minha%20conta%20Google%20%28o%20mesmo%20da%20Play%20Store%29%3A%20%0AModelo%20do%20celular%3A%20%0A"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10" /><path d="M3 7l9 6l9 -6" /></svg></span>Pedir acesso por e-mail</a></li>
+        <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7a4 4 0 1 0 8 0a4 4 0 0 0 -8 0" /><path d="M6 21v-2a4 4 0 0 1 4 -4h4" /><path d="M15 19l2 2l4 -4" /></svg></span><h3>Aceite o convite</h3><p>Quando respondermos que você foi adicionado, abra a página de teste com essa conta e toque no botão para participar do teste.</p><a class="btn btn-ghost" href="https://play.google.com/apps/testing/app.everydaygym">Página de teste</a></li>
+        <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3.71v16.58a.7 .7 0 0 0 1.05 .606l14.622 -8.42a.55 .55 0 0 0 0 -.953l-14.622 -8.419a.7 .7 0 0 0 -1.05 .607l0 -.001" /><path d="M15 9l-10.5 11.5" /><path d="M4.5 3.5l10.5 11.5" /></svg></span><h3>Instale pela Play Store</h3><p>Depois de aceitar, instale o app pela Google Play. Ele se atualiza sozinho como qualquer outro.</p><a class="btn btn-ghost" href="https://play.google.com/store/apps/details?id=app.everydaygym"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3.71v16.58a.7 .7 0 0 0 1.05 .606l14.622 -8.42a.55 .55 0 0 0 0 -.953l-14.622 -8.419a.7 .7 0 0 0 -1.05 .607l0 -.001" /><path d="M15 9l-10.5 11.5" /><path d="M4.5 3.5l10.5 11.5" /></svg></span>Abrir na Google Play</a></li>
+      </ol>
+      <p class="note">A página da Play Store só abre para quem já está no teste. Requer Android 8.0 ou mais novo.</p>
+    </div>
+  </section>
+
+  <section class="block" id="perguntas">
+    <div class="wrap">
+      <h2>Perguntas frequentes</h2>
+      <details><summary>É grátis?</summary><p>Sim. Sem anúncios, sem assinatura e sem compras dentro do app.</p></details>
+      <details><summary>Preciso criar conta?</summary><p>Não. O Everyday Gym não tem conta, login nem servidor. Tudo fica guardado no seu celular.</p></details>
+      <details><summary>Precisa de internet?</summary><p>Não. O app nem tem a permissão de internet do Android, e você pode conferir isso na página da Play Store e nas configurações do celular. Até a leitura dos prints acontece no próprio aparelho.</p></details>
+      <details><summary>E se eu trocar de celular?</summary><p>Faça um backup em Configurações: ele vira um arquivo que você salva onde quiser (no computador, no Google Drive…). No celular novo, restaure esse arquivo.</p></details>
+      <details><summary>Por que preciso pedir acesso para baixar?</summary><p>Antes de ser publicado para todos, o Google exige que o app passe por um teste fechado com pessoas convidadas. Quem participa recebe as novidades primeiro e ajuda com sugestões.</p></details>
+      <details><summary>Funciona no iPhone?</summary><p>Por enquanto só Android. Uma versão para iPhone está nos planos.</p></details>
+      <details><summary>O app substitui um professor?</summary><p>Não. O Everyday Gym organiza e registra seu treino, mas não substitui a orientação de um profissional de educação física ou de um médico.</p></details>
+    </div>
+  </section>
 </main>
+
+<footer class="bottom">
+  <div class="wrap">
+    <span>© 2026 RCA Dev · <a href="mailto:rcadevteam@gmail.com">rcadevteam@gmail.com</a></span>
+    <nav>
+      <a href="privacidade/">Política de privacidade</a>
+      <a href="termos/">Termos de uso</a>
+      <a href="suporte/">Suporte</a>
+    </nav>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
 </body>
 </html>

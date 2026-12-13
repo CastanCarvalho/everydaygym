@@ -1,14 +1,38 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Política de Privacidade: Everyday Gym</title>
-<link rel="stylesheet" href="../assets/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de Privacidade: Everyday Gym</title>
+  <meta name="description" content="Política de Privacidade: Everyday Gym">
+  <meta property="og:title" content="Política de Privacidade: Everyday Gym">
+  <meta property="og:description" content="Política de Privacidade: Everyday Gym">
+  <meta property="og:image" content="https://castancarvalho.github.io/everydaygym/assets/og-pt.jpg">
+  <meta name="theme-color" content="#000000">
+  <link rel="alternate" hreflang="pt-BR" href="https://castancarvalho.github.io/everydaygym/privacidade/">
+  <link rel="alternate" hreflang="en-US" href="https://castancarvalho.github.io/everydaygym/privacy/">
+  <link rel="alternate" hreflang="x-default" href="https://castancarvalho.github.io/everydaygym/privacy/">
+  <link rel="icon" href="../favicon.png">
+  <link rel="stylesheet" href="../assets/site.css">
 </head>
 <body>
-<main>
-<nav><a href="../">Everyday Gym</a><a href="../privacy/" hreflang="en">English</a></nav>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../"><img src="../assets/icon.png" alt="">Everyday Gym</a>
+    <nav>
+      <a href="../#beta">Entrar no beta</a>
+      <a class="opt" href="../privacidade/" aria-current="page">Privacidade</a>
+      <a href="../suporte/">Suporte</a>
+      <div class="lang" role="group" aria-label="Idioma">
+        <a href="../privacidade/" hreflang="pt-BR" aria-current="true" title="Português (Brasil)" aria-label="Português (Brasil)"><svg viewBox="0 0 20 14"><rect width="20" height="14" fill="#009c3b"/><path d="M10 1.8 18 7 10 12.2 2 7z" fill="#ffdf00"/><circle cx="10" cy="7" r="3.2" fill="#002776"/></svg></a>
+        <a href="../privacy/" hreflang="en-US" title="English (US)" aria-label="English (US)"><svg viewBox="0 0 19 10" preserveAspectRatio="none"><rect width="19" height="10" fill="#b22234"/><path d="M0 1.15h19M0 2.69h19M0 4.23h19M0 5.77h19M0 7.31h19M0 8.85h19" stroke="#fff" stroke-width=".77"/><rect width="7.6" height="5.38" fill="#3c3b6e"/></svg></a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main class="doc">
+  <div class="wrap">
 <h1>Política de Privacidade: Everyday Gym</h1>
 <p><strong>Versão:</strong> 1 · <strong>Vigente desde:</strong> 16 de novembro de 2026</p>
 <h2>Resumo</h2>
@@ -17,7 +41,9 @@
 <li><strong>O app não tem acesso à internet.</strong> Ele não tem a permissão de internet do Android, e você pode conferir isso na página do app na Play Store e nas configurações do celular.</li>
 <li><strong>Sem conta, sem anúncios, sem analytics e sem rastreamento.</strong></li>
 <li><strong>O print do seu treino é lido no próprio celular.</strong> A imagem não é enviada para lugar nenhum.</li>
+<li><strong>Se você usa o app no relógio, o treino vai direto do celular para ele.</strong> Só por Bluetooth ou Wi-Fi local, nunca pela internet (item 2).</li>
 <li><strong>Você controla o backup.</strong> O backup é um arquivo que você salva onde quiser, e você pode apagar tudo a qualquer momento.</li>
+<li><strong>Compartilhar um plano é escolha sua.</strong> O arquivo do plano leva só a estrutura do treino, sem cargas, histórico ou dados do corpo, e quem envia é o app que você escolher (item 4).</li>
 </ul>
 <h2>1. Quem somos</h2>
 <p>O Everyday Gym é um aplicativo gratuito desenvolvido por RCA Dev, desenvolvedor independente no Brasil ("nós").
@@ -68,6 +94,7 @@ Contato para assuntos de privacidade: <a href="mailto:rcadevteam@gmail.com">rcad
 </tbody>
 </table>
 <p>Peso e medidas corporais são <strong>dados pessoais sensíveis (saúde)</strong> pela Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018). Eles nunca saem do seu aparelho, exceto dentro de um backup que <strong>você</strong> decidir salvar (item 4).</p>
+<p><strong>App do relógio (Wear OS).</strong> Se você instalar o Everyday Gym no relógio, durante um treino o celular envia a ele o treino em andamento (exercícios, séries, repetições, cargas, regulagens e descanso), e o relógio envia ao celular as séries que você marcar nele. Essa troca passa pelo Google Play Services do celular e do relógio <strong>só por conexão direta entre os dois (Bluetooth ou Wi-Fi local), nunca pela internet nem por servidores</strong>, e só entre os apps Everyday Gym dos seus aparelhos. Com o relógio longe do celular, os dois só voltam a se falar quando estiverem perto. O relógio guarda apenas o treino em andamento e as séries ainda não enviadas; seu peso e suas medidas não vão para o relógio.</p>
 <h2>3. O que o app NÃO faz</h2>
 <ul>
 <li>Não acessa a internet.</li>
@@ -75,12 +102,14 @@ Contato para assuntos de privacidade: <a href="mailto:rcadevteam@gmail.com">rcad
 <li>Não usa SDKs de anúncios, analytics, relatórios de falhas ou rastreamento. A biblioteca de leitura de texto do Google (ML Kit) roda inteiramente no aparelho, e a permissão de rede que ela pediria foi removida do app.</li>
 <li>Não vende nem compartilha dados com ninguém.</li>
 </ul>
-<h2>4. Backup</h2>
+<h2>4. Backup e planos compartilhados</h2>
 <ul>
-<li>O backup é um arquivo <code>.zip</code> com seus dados (incluindo as preferências e o nome que você informou) e as fotos e vídeos dos seus exercícios personalizados. Você escolhe onde salvar pelo seletor de arquivos do Android: no celular, num computador ou num serviço de nuvem que apareça no seletor, como o Google Drive.</li>
+<li>O backup é um arquivo <code>.edgbackup</code> (um ZIP) com seus dados (incluindo as preferências e o nome que você informou) e as fotos e vídeos dos seus exercícios personalizados. Você escolhe onde salvar pelo seletor de arquivos do Android: no celular, num computador ou num serviço de nuvem que apareça no seletor, como o Google Drive.</li>
 <li>O app <strong>não faz login</strong> em nenhuma conta e só acessa o arquivo que você escolher. Se você salvar em um serviço de nuvem, o arquivo fica sujeito às regras desse serviço.</li>
 <li>O backup contém dados sensíveis (item 2) e não é criptografado. Guarde-o em um lugar seguro.</li>
 <li>O backup automático do Android para a nuvem fica desligado no app.</li>
+<li><strong>Compartilhar um plano</strong> (Planos → Compartilhar ou Salvar como arquivo) cria um arquivo <code>.edg</code> com o nome do plano, os treinos e, em cada exercício, séries, repetições, descanso e observações, mais os exercícios personalizados que o plano usa, com suas fotos e vídeos. Ele <strong>não</strong> leva cargas, histórico, peso e medidas, preferências nem o seu nome. O arquivo vai para o app que você escolher na tela de compartilhamento do Android (por exemplo, o WhatsApp), sob as regras desse app; o Everyday Gym não envia nada.</li>
+<li><strong>Abrir um arquivo recebido:</strong> quando você abre um plano ou backup com o Everyday Gym, o app lê só esse arquivo. Um plano aparece para você revisar antes de salvar; um backup pede confirmação antes de substituir seus dados.</li>
 </ul>
 <h2>5. Permissões do Android</h2>
 <table>
@@ -94,8 +123,18 @@ Contato para assuntos de privacidade: <a href="mailto:rcadevteam@gmail.com">rcad
 <tbody>
 <tr>
 <td>Notificações</td>
-<td>Só quando você liga um aviso</td>
-<td>Lembretes de treino, validade do plano e fim do descanso</td>
+<td>Quando você liga um aviso ou começa um treino com o aviso de fim do descanso ligado</td>
+<td>Lembretes de treino, validade do plano, contagem e fim do descanso</td>
+</tr>
+<tr>
+<td>Notificações ao vivo (Android 16+)</td>
+<td>Concedida na instalação; você pode desligar nas configurações do celular</td>
+<td>Mostrar a contagem do descanso ao lado do relógio</td>
+</tr>
+<tr>
+<td>Alarmes e lembretes (Android 12+)</td>
+<td>Só se você permitir; o app pede uma vez, durante um descanso</td>
+<td>Avisar o fim do descanso na hora certa com a tela apagada</td>
 </tr>
 <tr>
 <td>Vibração</td>
@@ -109,6 +148,7 @@ Contato para assuntos de privacidade: <a href="mailto:rcadevteam@gmail.com">rcad
 </tr>
 </tbody>
 </table>
+<p>Em Configurações → Permissões você vê quais estão permitidas e pode permitir as que faltam.</p>
 <p>O acesso a fotos e vídeos usa o <strong>seletor do sistema</strong>: o app só recebe os arquivos que você escolher ou compartilhar com ele.</p>
 <h2>6. Google Play e Android</h2>
 <p>O app é distribuído pela Google Play. O Google pode coletar informações sobre instalações e, se você permitiu nas configurações do celular, relatórios de falhas do Android. Essa coleta é feita pelo Google, não pelo app, e segue a Política de Privacidade do Google (<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>). O desenvolvedor recebe do Google apenas estatísticas agregadas, que não identificam você.</p>
@@ -124,6 +164,19 @@ Contato para assuntos de privacidade: <a href="mailto:rcadevteam@gmail.com">rcad
 <p>O app não é direcionado a menores de 13 anos.</p>
 <h2>9. Mudanças nesta política</h2>
 <p>Se esta política mudar, a nova versão será publicada neste endereço e mostrada no app antes de valer.</p>
+  </div>
 </main>
+
+<footer class="bottom">
+  <div class="wrap">
+    <span>© 2026 RCA Dev · <a href="mailto:rcadevteam@gmail.com">rcadevteam@gmail.com</a></span>
+    <nav>
+      <a href="../privacidade/">Política de privacidade</a>
+      <a href="../termos/">Termos de uso</a>
+      <a href="../suporte/">Suporte</a>
+    </nav>
+  </div>
+</footer>
+<script src="../assets/site.js"></script>
 </body>
 </html>

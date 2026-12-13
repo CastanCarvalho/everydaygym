@@ -1,16 +1,38 @@
-# Everyday Gym: public pages
+# Everyday Gym: public site
 
-Public web pages for the Everyday Gym Android app, served by GitHub Pages. The Play Store listing
-links to the privacy policy here.
+Public site of the Everyday Gym Android app, served by GitHub Pages from `main`:
+https://castancarvalho.github.io/everydaygym/. The Play Store listing links to the privacy policy here.
 
-- English: `privacy/`
-- Portuguese: `privacidade/`
+| Page | Portuguese | English |
+|---|---|---|
+| Home: what it is, how it works, features, screens, joining the beta, FAQ | `/` | `en/` |
+| Support | `suporte/` | `support/` |
+| Privacy policy (Play Store URL: `privacy/`) | `privacidade/` | `privacy/` |
+| Terms of use | `termos/` | `terms/` |
 
-The text comes from the app repository's `legal/` folder, which the app also shows on screen, so
-the page and the app always say the same thing. Never edit the HTML by hand: change `legal/` in the
-app repository, then regenerate and commit:
+The app is in closed testing, so the download is through Google Play: visitors email
+rcadevteam@gmail.com with their Google account to be added to the testers, then join through the
+testing page (`play.google.com/apps/testing/app.everydaygym`) and install from the Play Store.
+
+## Building
+Never edit the generated `index.html` files by hand. `build.py` writes every page from one template
+(header, language flags, footer):
+- home and support from `src/<page>.<pt|en>.html` (`{icon:<name>}` inlines `icons/<name>.svg`; `{root}`,
+  `{home}`, `{email}`, `{beta_mailto}`, `{play_store}` and the like are filled in);
+- privacy and terms from the app repository's `legal/` folder, which the app also shows on screen, so
+  the page and the app always say the same thing.
 
 ```bash
 pip install markdown
 python3 build.py ../Everyday-Gym/legal
 ```
+
+When you change a page's text in one language, change the other too. The Portuguese home sends
+visitors whose browser is in another language to `en/` until they pick a flag (`assets/site.js`
+remembers it).
+
+## Assets
+- `assets/site.css`: the app's dark green palette (`Color.kt`, GreenDark) with One UI pills and cards.
+- `assets/screens/<pt|en>/1–8.webp`, `assets/icon.png`, `favicon.png` and `assets/og-*.jpg` come from the
+  app's Play Store graphics (`androidApp/src/main/play/listings/`); refresh them after new store screenshots.
+- `icons/`: [Tabler Icons](https://tabler.io/icons) outline SVGs (MIT, `icons/LICENSE-tabler`).

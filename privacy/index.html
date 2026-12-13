@@ -1,14 +1,38 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="en-US">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy: Everyday Gym</title>
-<link rel="stylesheet" href="../assets/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy: Everyday Gym</title>
+  <meta name="description" content="Privacy Policy: Everyday Gym">
+  <meta property="og:title" content="Privacy Policy: Everyday Gym">
+  <meta property="og:description" content="Privacy Policy: Everyday Gym">
+  <meta property="og:image" content="https://castancarvalho.github.io/everydaygym/assets/og-en.jpg">
+  <meta name="theme-color" content="#000000">
+  <link rel="alternate" hreflang="pt-BR" href="https://castancarvalho.github.io/everydaygym/privacidade/">
+  <link rel="alternate" hreflang="en-US" href="https://castancarvalho.github.io/everydaygym/privacy/">
+  <link rel="alternate" hreflang="x-default" href="https://castancarvalho.github.io/everydaygym/privacy/">
+  <link rel="icon" href="../favicon.png">
+  <link rel="stylesheet" href="../assets/site.css">
 </head>
 <body>
-<main>
-<nav><a href="../">Everyday Gym</a><a href="../privacidade/" hreflang="pt-BR">Português</a></nav>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../en/"><img src="../assets/icon.png" alt="">Everyday Gym</a>
+    <nav>
+      <a href="../en/#beta">Join the beta</a>
+      <a class="opt" href="../privacy/" aria-current="page">Privacy</a>
+      <a href="../support/">Support</a>
+      <div class="lang" role="group" aria-label="Language">
+        <a href="../privacidade/" hreflang="pt-BR" title="Português (Brasil)" aria-label="Português (Brasil)"><svg viewBox="0 0 20 14"><rect width="20" height="14" fill="#009c3b"/><path d="M10 1.8 18 7 10 12.2 2 7z" fill="#ffdf00"/><circle cx="10" cy="7" r="3.2" fill="#002776"/></svg></a>
+        <a href="../privacy/" hreflang="en-US" aria-current="true" title="English (US)" aria-label="English (US)"><svg viewBox="0 0 19 10" preserveAspectRatio="none"><rect width="19" height="10" fill="#b22234"/><path d="M0 1.15h19M0 2.69h19M0 4.23h19M0 5.77h19M0 7.31h19M0 8.85h19" stroke="#fff" stroke-width=".77"/><rect width="7.6" height="5.38" fill="#3c3b6e"/></svg></a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main class="doc">
+  <div class="wrap">
 <h1>Privacy Policy: Everyday Gym</h1>
 <blockquote>
 <p>This is a translation of the <a href="../privacidade/">Portuguese version</a>, which prevails in case of conflict.</p>
@@ -20,7 +44,9 @@
 <li><strong>The app has no internet access.</strong> It does not have Android's internet permission, and you can check this on the app's Play Store page and in your phone's settings.</li>
 <li><strong>No account, no ads, no analytics and no tracking.</strong></li>
 <li><strong>Screenshots of your workout are read on the phone itself.</strong> The image is not sent anywhere.</li>
+<li><strong>If you use the app on your watch, the workout goes straight from the phone to it.</strong> Only over Bluetooth or the local Wi-Fi, never over the internet (section 2).</li>
 <li><strong>You control the backup.</strong> A backup is a file you save wherever you like, and you can delete everything at any time.</li>
+<li><strong>Sharing a plan is your choice.</strong> A plan file carries only the workout's structure, with no weights, history or body data, and the app you choose sends it (section 4).</li>
 </ul>
 <h2>1. Who we are</h2>
 <p>Everyday Gym is a free app developed by RCA Dev, an independent developer in Brazil ("we").
@@ -71,6 +97,7 @@ Privacy contact: <a href="mailto:rcadevteam@gmail.com">rcadevteam@gmail.com</a>.
 </tbody>
 </table>
 <p>Body weight and measurements are <strong>sensitive personal data (health)</strong> under Brazil's General Data Protection Law (LGPD, Law 13,709/2018). They never leave your device, except inside a backup that <strong>you</strong> decide to save (section 4).</p>
+<p><strong>Watch app (Wear OS).</strong> If you install Everyday Gym on your watch, during a workout the phone sends it the workout in progress (exercises, sets, reps, weights, machine settings and rest), and the watch sends the phone the sets you mark on it. This goes through Google Play services on the phone and the watch <strong>only over a direct connection between the two (Bluetooth or the local Wi-Fi), never over the internet or through servers</strong>, and only between the Everyday Gym apps on your devices. With the watch away from the phone, they talk again only once they are close. The watch keeps only the workout in progress and the sets not sent yet; your body weight and measurements never go to the watch.</p>
 <h2>3. What the app does NOT do</h2>
 <ul>
 <li>It does not access the internet.</li>
@@ -78,12 +105,14 @@ Privacy contact: <a href="mailto:rcadevteam@gmail.com">rcadevteam@gmail.com</a>.
 <li>It does not use ad, analytics, crash reporting or tracking SDKs. Google's text recognition library (ML Kit) runs entirely on the device, and the network permission it would request has been removed from the app.</li>
 <li>It does not sell or share data with anyone.</li>
 </ul>
-<h2>4. Backup</h2>
+<h2>4. Backup and shared plans</h2>
 <ul>
-<li>A backup is a <code>.zip</code> file with your data (including your preferences and the name you entered) and the photos and videos of your custom exercises. You choose where to save it with Android's file picker: on the phone, on a computer or in a cloud service that shows up in the picker, such as Google Drive.</li>
+<li>A backup is a <code>.edgbackup</code> file (a ZIP) with your data (including your preferences and the name you entered) and the photos and videos of your custom exercises. You choose where to save it with Android's file picker: on the phone, on a computer or in a cloud service that shows up in the picker, such as Google Drive.</li>
 <li>The app <strong>does not sign in</strong> to any account and only accesses the file you choose. If you save it to a cloud service, the file is subject to that service's rules.</li>
 <li>The backup contains sensitive data (section 2) and is not encrypted. Keep it somewhere safe.</li>
 <li>Android's automatic cloud backup is turned off for the app.</li>
+<li><strong>Sharing a plan</strong> (Plans → Share or Save as file) creates a <code>.edg</code> file with the plan's name, its workouts and, for each exercise, sets, reps, rest and notes, plus the custom exercises the plan uses, with their photos and videos. It does <strong>not</strong> carry weights, history, body weight and measurements, preferences or your name. The file goes to the app you pick in Android's share screen (for example, WhatsApp), under that app's rules; Everyday Gym itself sends nothing.</li>
+<li><strong>Opening a received file:</strong> when you open a plan or a backup with Everyday Gym, the app reads only that file. A plan is shown for you to review before it is saved; a backup asks before replacing your data.</li>
 </ul>
 <h2>5. Android permissions</h2>
 <table>
@@ -97,8 +126,18 @@ Privacy contact: <a href="mailto:rcadevteam@gmail.com">rcadevteam@gmail.com</a>.
 <tbody>
 <tr>
 <td>Notifications</td>
-<td>Only when you turn on an alert</td>
-<td>Workout reminders, plan expiry and end of rest</td>
+<td>When you turn on an alert or start a workout with the end-of-rest alert on</td>
+<td>Workout reminders, plan expiry, rest countdown and end of rest</td>
+</tr>
+<tr>
+<td>Live notifications (Android 16+)</td>
+<td>Granted at install; you can turn it off in your phone's settings</td>
+<td>Showing the rest countdown next to the clock</td>
+</tr>
+<tr>
+<td>Alarms &amp; reminders (Android 12+)</td>
+<td>Only if you allow it; the app asks once, during a rest</td>
+<td>Signaling the end of rest on time with the screen off</td>
 </tr>
 <tr>
 <td>Vibration</td>
@@ -112,6 +151,7 @@ Privacy contact: <a href="mailto:rcadevteam@gmail.com">rcadevteam@gmail.com</a>.
 </tr>
 </tbody>
 </table>
+<p>Settings → Permissions shows which ones are allowed and lets you allow the missing ones.</p>
 <p>Access to photos and videos uses the <strong>system picker</strong>: the app only receives the files you choose or share with it.</p>
 <h2>6. Google Play and Android</h2>
 <p>The app is distributed through Google Play. Google may collect information about installs and, if you allowed it in your phone's settings, Android crash reports. Google does this, not the app, under Google's Privacy Policy (<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>). The developer only receives aggregated statistics from Google, which do not identify you.</p>
@@ -127,6 +167,19 @@ Privacy contact: <a href="mailto:rcadevteam@gmail.com">rcadevteam@gmail.com</a>.
 <p>The app is not directed at children under 13.</p>
 <h2>9. Changes to this policy</h2>
 <p>If this policy changes, the new version will be published at this address and shown in the app before it takes effect.</p>
+  </div>
 </main>
+
+<footer class="bottom">
+  <div class="wrap">
+    <span>© 2026 RCA Dev · <a href="mailto:rcadevteam@gmail.com">rcadevteam@gmail.com</a></span>
+    <nav>
+      <a href="../privacy/">Privacy policy</a>
+      <a href="../terms/">Terms of use</a>
+      <a href="../support/">Support</a>
+    </nav>
+  </div>
+</footer>
+<script src="../assets/site.js"></script>
 </body>
 </html>
