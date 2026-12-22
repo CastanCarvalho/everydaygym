@@ -5,7 +5,7 @@ https://castancarvalho.github.io/everydaygym/. The Play Store listing links to t
 
 | Page | Portuguese | English |
 |---|---|---|
-| Home: what it is, how it works, features, screens, joining the beta, FAQ | `/` | `en/` |
+| Home: what it is, how it works, the watch app, features, screens, joining the beta, FAQ | `/` | `en/` |
 | Support | `suporte/` | `support/` |
 | Privacy policy (Play Store URL: `privacy/`) | `privacidade/` | `privacy/` |
 | Terms of use | `termos/` | `terms/` |
@@ -40,4 +40,6 @@ testing page and Play Store buttons are counted as events `beta-email`, `beta-te
 - `assets/site.css`: the app's dark green palette (`Color.kt`, GreenDark) with One UI pills and cards.
 - `assets/screens/<pt|en>/1–8.webp`, `assets/icon.png`, `favicon.png` and `assets/og-*.jpg` come from the
   app's Play Store graphics (`androidApp/src/main/play/listings/`); refresh them after new store screenshots.
+- `assets/watch/<pt|en>/1–5.webp`: the listing's `graphics/wear-screenshots/`, lossless WebP; the watch case around them is
+  drawn in `site.css` (`.watch`). When the watch app is on the Play Store, take "coming soon" out of the home's watch section and FAQ.
 - `icons/`: [Tabler Icons](https://tabler.io/icons) outline SVGs (MIT, `icons/LICENSE-tabler`).

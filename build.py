@@ -41,6 +41,7 @@ T = {
         "support_title": "Suporte · Everyday Gym",
         "support_description": "Ajuda, perguntas comuns e contato do Everyday Gym.",
         "how": "Como funciona", "how_id": "como-funciona", "features": "Recursos", "features_id": "recursos",
+        "watch": "Relógio", "watch_id": "relogio",
         "beta": "Entrar no beta", "support": "Suporte", "privacy_short": "Privacidade",
         "privacy": "Política de privacidade", "terms": "Termos de uso", "lang_group": "Idioma",
         "mail_subject": "Quero entrar no beta do Everyday Gym",
@@ -58,6 +59,7 @@ T = {
         "support_title": "Support · Everyday Gym",
         "support_description": "Help, common questions and contact for Everyday Gym.",
         "how": "How it works", "how_id": "how", "features": "Features", "features_id": "features",
+        "watch": "Watch", "watch_id": "watch",
         "beta": "Join the beta", "support": "Support", "privacy_short": "Privacy",
         "privacy": "Privacy policy", "terms": "Terms of use", "lang_group": "Language",
         "mail_subject": "I want to join the Everyday Gym beta",
@@ -190,7 +192,8 @@ def render(key: str, lang: str, legal: Path) -> str:
     body = re.sub(r"\{(\w+)\}", lambda m: values.get(m.group(1), m.group(0)), body)
 
     if key == "home":
-        nav = [("opt", f"#{t['how_id']}", t["how"]), ("opt", f"#{t['features_id']}", t["features"]),
+        nav = [("opt", f"#{t['how_id']}", t["how"]), ("opt", f"#{t['watch_id']}", t["watch"]),
+               ("opt", f"#{t['features_id']}", t["features"]),
                ("", "#beta", t["beta"]), ("opt", href("support"), t["support"])]
     else:
         nav = [("", f"{home}#beta", t["beta"]), ("opt", href("privacy"), t["privacy_short"]),
