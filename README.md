@@ -38,8 +38,11 @@ testing page and Play Store buttons are counted as events `beta-email`, `beta-te
 
 ## Assets
 - `assets/site.css`: the app's dark green palette (`Color.kt`, GreenDark) with One UI pills and cards.
-- `assets/screens/<pt|en>/1–8.webp`, `assets/icon.png`, `favicon.png` and `assets/og-*.jpg` come from the
-  app's Play Store graphics (`androidApp/src/main/play/listings/`); refresh them after new store screenshots.
+- `assets/screens/<pt|en>/1–8.webp`, `assets/hero-<pt|en>.webp` and `assets/og-<pt|en>.jpg` are the dark version of the
+  Play Store images. Never edit them: the app repository writes them here, after its StoreScreenshot tests, with
+  `node tools/store_screenshots/frame.cjs --site ../everydaygym` and the same option of `graphics.cjs`.
+  The eight screens are one scene cut in eight, so keep their order.
+- `assets/icon.png` and `favicon.png` come from the listing's icon (`androidApp/src/main/play/listings/`).
 - `assets/watch/<pt|en>/1–5.webp`: the listing's `graphics/wear-screenshots/`, lossless WebP; the watch case around them is
   drawn in `site.css` (`.watch`). When the watch app is on the Play Store, take "coming soon" out of the home's watch section and FAQ.
 - `icons/`: [Tabler Icons](https://tabler.io/icons) outline SVGs (MIT, `icons/LICENSE-tabler`).
