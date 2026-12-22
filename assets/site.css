@@ -41,7 +41,7 @@ header.top .wrap { display: flex; align-items: center; gap: 24px; height: 64px; 
 header.top nav { margin-left: auto; display: flex; gap: 20px; flex-wrap: wrap; align-items: center; }
 header.top nav a { color: var(--muted); text-decoration: none; font-size: 15px; }
 header.top nav a:hover, header.top nav a[aria-current] { color: var(--text); }
-@media (max-width: 720px) { header.top nav .opt { display: none; } header.top .wrap { gap: 12px; } header.top nav { gap: 14px; } }
+@media (max-width: 780px) { header.top nav .opt { display: none; } header.top .wrap { gap: 12px; } header.top nav { gap: 14px; } }
 
 /* Buttons: pills, as in the app */
 .btn {
