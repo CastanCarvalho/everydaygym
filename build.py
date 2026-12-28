@@ -15,7 +15,7 @@ from urllib.parse import quote
 import markdown
 
 ROOT = Path(__file__).parent
-SITE = "https://castancarvalho.github.io/everydaygym/"
+SITE = "https://everydaygym.rcadev.com.br/"
 EMAIL = "rcadevteam@gmail.com"
 PACKAGE = "app.everydaygym"
 # GoatCounter site code (https://<code>.goatcounter.com): page views without cookies or personal data.
