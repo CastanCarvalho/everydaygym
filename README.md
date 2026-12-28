@@ -1,7 +1,7 @@
 # Everyday Gym: public site
 
 Public site of the Everyday Gym Android app, served by GitHub Pages from `main`:
-https://castancarvalho.github.io/everydaygym/. The Play Store listing links to the privacy policy here.
+https://everydaygym.rcadev.com.br/. The Play Store listing links to the privacy policy here.
 
 | Page | Portuguese | English |
 |---|---|---|
@@ -13,6 +13,18 @@ https://castancarvalho.github.io/everydaygym/. The Play Store listing links to t
 The app is in closed testing, so the download is through Google Play: visitors email
 rcadevteam@gmail.com with their Google account to be added to the testers, then join through the
 testing page (`play.google.com/apps/testing/app.everydaygym`) and install from the Play Store.
+
+## Domain
+`everydaygym.rcadev.com.br` is a subdomain of `rcadev.com.br` (Registro.br, DNS on Cloudflare's free plan; other
+subdomains belong to other projects). GitHub Pages still hosts the site:
+- Cloudflare › `rcadev.com.br` › DNS: `CNAME`, name `everydaygym`, target `castancarvalho.github.io`, proxy status
+  **DNS only** (gray cloud: GitHub issues the HTTPS certificate and must see the record itself).
+- This repository › Settings › Pages: custom domain `everydaygym.rcadev.com.br`, **Enforce HTTPS** on. GitHub keeps it
+  in the `CNAME` file of `main`: never delete that file.
+
+The old address, `https://castancarvalho.github.io/everydaygym/`, redirects to the new one page by page while the custom
+domain is set, so old links (the Play Store listing, shared links) keep working. The address is written in one place,
+`SITE` in `build.py`.
 
 ## Building
 Never edit the generated `index.html` files by hand. `build.py` writes every page from one template
