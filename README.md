@@ -14,6 +14,11 @@ The app is in closed testing, so the download is through Google Play: visitors e
 rcadevteam@gmail.com with their Google account to be added to the testers, then join through the
 testing page (`play.google.com/apps/testing/app.everydaygym`) and install from the Play Store.
 
+## Support
+The support page sends people to the form at https://suporte.rcadev.com.br/ (`SUPPORT_FORM` in `build.py`), with
+suporte@rcadev.com.br as the alternative. Beta requests still go to rcadevteam@gmail.com. What the form receives is
+described in section 7 of the privacy policy (version 2).
+
 ## Domain
 `everydaygym.rcadev.com.br` is a subdomain of `rcadev.com.br` (Registro.br, DNS on Cloudflare's free plan; other
 subdomains belong to other projects). GitHub Pages still hosts the site:
@@ -30,7 +35,7 @@ domain is set, so old links (the Play Store listing, shared links) keep working.
 Never edit the generated `index.html` files by hand. `build.py` writes every page from one template
 (header, language flags, footer):
 - home and support from `src/<page>.<pt|en>.html` (`{icon:<name>}` inlines `icons/<name>.svg`; `{root}`,
-  `{home}`, `{email}`, `{beta_mailto}`, `{play_store}` and the like are filled in);
+  `{home}`, `{email}`, `{beta_mailto}`, `{support_form}`, `{play_store}` and the like are filled in);
 - privacy and terms from the app repository's `legal/` folder, which the app also shows on screen, so
   the page and the app always say the same thing.
 
@@ -46,7 +51,8 @@ remembers it).
 ## Page views
 [GoatCounter](https://www.goatcounter.com), site code `everydaygym` (`GOATCOUNTER` in `build.py`;
 dashboard at https://everydaygym.goatcounter.com): no cookies, no personal data. Clicks on the beta email,
-testing page and Play Store buttons are counted as events `beta-email`, `beta-testing-page` and `play-store`.
+testing page, Play Store and support form buttons are counted as events `beta-email`, `beta-testing-page`, `play-store` and
+`support-form`.
 
 ## Assets
 - `assets/site.css`: the app's dark green palette (`Color.kt`, GreenDark) with One UI pills and cards.

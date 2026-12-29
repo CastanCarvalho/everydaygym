@@ -17,6 +17,9 @@ import markdown
 ROOT = Path(__file__).parent
 SITE = "https://everydaygym.rcadev.com.br/"
 EMAIL = "rcadevteam@gmail.com"
+SUPPORT_EMAIL = "suporte@rcadev.com.br"
+# The support form, shared with other apps and kept in its own project; `app` and `lang` are its contract.
+SUPPORT_FORM = "https://suporte.rcadev.com.br/?app=everydaygym&amp;lang="
 PACKAGE = "app.everydaygym"
 # GoatCounter site code (https://<code>.goatcounter.com): page views without cookies or personal data.
 GOATCOUNTER = "everydaygym"
@@ -144,10 +147,10 @@ def icon(name: str) -> str:
             f'stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">{paths}</svg></span>')
 
 
-def mailto(subject: str, body: str = "") -> str:
-    """A mailto link to the developer, escaped for an HTML attribute."""
+def mailto(subject: str, body: str = "", email: str = EMAIL) -> str:
+    """A mailto link, to the developer by default, escaped for an HTML attribute."""
     query = "subject=" + quote(subject) + ("&amp;body=" + quote(body) if body else "")
-    return f"mailto:{EMAIL}?{query}"
+    return f"mailto:{email}?{query}"
 
 
 def web_links(text: str) -> str:
@@ -181,7 +184,8 @@ def render(key: str, lang: str, legal: Path) -> str:
 
     values = {
         "beta_mailto": mailto(t["mail_subject"], t["mail_body"]),
-        "support_mailto": mailto(t["support_subject"]),
+        "support_mailto": mailto(t["support_subject"], email=SUPPORT_EMAIL),
+        "support_email": SUPPORT_EMAIL, "support_form": SUPPORT_FORM + lang,
         "email": EMAIL,
         "play_testing": f"https://play.google.com/apps/testing/{PACKAGE}",
         "play_store": f"https://play.google.com/store/apps/details?id={PACKAGE}",
